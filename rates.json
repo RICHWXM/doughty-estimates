@@ -1,0 +1,13 @@
+{
+  "skilled_day": 220.0,
+  "labourer_day": 150.0,
+  "brick_laid": 1.15,
+  "block_100": 3.0,
+  "block_140": 3.5,
+  "trench_block": 4.5,
+  "lintel_fit": 10.0,
+  "plastering_m2": 40.0,
+  "render_spray_m2": 60.0,
+  "render_sand_m2": 40.0,
+  "door_frame": 200.0
+}
